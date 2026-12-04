@@ -1,0 +1,28 @@
+{
+  "web": {
+    "version": 1,
+    "baseWidth": 1920,
+    "baseHeight": 1080,
+    "theme": {
+      "background": "#001F3F",
+      "accentColor": "#00BFA5",
+      "textColor": "#FFFFFF",
+      "backgroundGradientTo": "#131C33",
+      "surfaceColor": "#151E35",
+      "borderColor": "#263352"
+    },
+    "html": "<div data-clip-id=\"point\" data-track=\"motion\" data-name=\"Point\" data-start=\"0.0\" data-end=\"2.0\" data-enter=\"zoom-in\" data-enter-dur=\"0.5\" data-exit=\"none\" style=\"position: absolute; width: 10px; height: 10px; background: white; top: 50%; left: 50%; transform: translate(-50%, -50%);\">\n  <div data-clip-id=\"curve1\" data-track=\"motion\" data-name=\"Curve 1\" data-start=\"2.0\" data-end=\"4.0\" data-enter=\"slide-up\" data-enter-dur=\"0.5\" data-exit=\"none\" style=\"position: absolute; width: 100px; height: 10px; background: #00bfa5; top: 50%; left: 50%; transform: translate(-50%, -50%);\">\n    <div data-clip-id=\"curve2\" data-track=\"motion\" data-name=\"Curve 2\" data-start=\"2.0\" data-end=\"4.0\" data-enter=\"slide-left\" data-enter-dur=\"0.5\" data-exit=\"none\" style=\"position: absolute; width: 100px; height: 10px; background: #00bfa5; top: 50%; left: 50%; transform: translate(-50%, -50%);\">\n      <div data-clip-id=\"curve3\" data-track=\"motion\" data-name=\"Curve 3\" data-start=\"2.0\" data-end=\"4.0\" data-enter=\"slide-right\" data-enter-dur=\"0.5\" data-exit=\"none\" style=\"position: absolute; width: 100px; height: 10px; background: #00bfa5; top: 50%; left: 50%; transform: translate(-50%, -50%);\">\n        <div data-clip-id=\"text\" data-track=\"text\" data-name=\"Text\" data-start=\"4.0\" data-end=\"8.0\" data-enter=\"fade\" data-enter-dur=\"0.5\" data-exit=\"none\" style=\"position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 32px; font-weight: bold; color: white; text-align: center;\">\n          声音有了形状\n        </div>\n      </div>\n    </div>\n  </div>\n</div>",
+    "css": "body {\n  margin: 0;\n  padding: 0;\n  overflow: hidden;\n  background: var(--bg);\n  color: var(--ink);\n  font-family: Arial, sans-serif;\n}\n\n[data-clip-id] {\n  will-change: transform, opacity;\n}\n\n[data-track=\"motion\"] {\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  pointer-events: none;\n}\n\n[data-enter=\"zoom-in\"] {\n  animation: zoomIn 0.5s forwards;\n}\n\n[data-enter=\"slide-up\"] {\n  animation: slideUp 0.5s forwards;\n}\n\n[data-enter=\"slide-left\"] {\n  animation: slideLeft 0.5s forwards;\n}\n\n[data-enter=\"slide-right\"] {\n  animation: slideRight 0.5s forwards;\n}\n\n[data-enter=\"fade\"] {\n  animation: fadeIn 0.5s forwards;\n}\n\n@keyframes zoomIn {\n  from {\n    transform: translate(-50%, -50%) scale(0);\n    opacity: 0;\n  }\n  to {\n    transform: translate(-50%, -50%) scale(1);\n    opacity: 1;\n  }\n}\n\n@keyframes slideUp {\n  from {\n    transform: translate(-50%, -50%) translateY(50px);\n    opacity: 0;\n  }\n  to {\n    transform: translate(-50%, -50%);\n    opacity: 1;\n  }\n}\n\n@keyframes slideLeft {\n  from {\n    transform: translate(-50%, -50%) translateX(-50px);\n    opacity: 0;\n  }\n  to {\n    transform: translate(-50%, -50%);\n    opacity: 1;\n  }\n}\n\n@keyframes slideRight {\n  from {\n    transform: translate(-50%, -50%) translateX(50px);\n    opacity: 0;\n  }\n  to {\n    transform: translate(-50%, -50%);\n    opacity: 1;\n  }\n}\n\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n  }\n  to {\n    opacity: 1;\n  }\n}",
+    "script": "",
+    "overrides": {}
+  },
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 8,
+  "times": [
+    3,
+    6
+  ],
+  "includeImage": true
+}

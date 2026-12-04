@@ -1,0 +1,157 @@
+{
+  "ok": true,
+  "mode": "overview",
+  "inputHash": "6fe081d5faad36e3",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 8.0,
+  "frames": [
+    {
+      "time": 3,
+      "frame": 72,
+      "runtimeErrors": [],
+      "mediaWarnings": [],
+      "activeClips": [
+        {
+          "id": "curve1",
+          "status": "ok",
+          "box": {
+            "x": 901.2,
+            "y": 533.4,
+            "w": 116,
+            "h": 11.6,
+            "right": 1017.2,
+            "bottom": 545
+          },
+          "visibleRatio": 1,
+          "opacity": 1,
+          "clippedOut": false,
+          "collapsed": false
+        },
+        {
+          "id": "curve2",
+          "status": "ok",
+          "box": {
+            "x": 901.2,
+            "y": 533.4,
+            "w": 116,
+            "h": 11.6,
+            "right": 1017.2,
+            "bottom": 545
+          },
+          "visibleRatio": 1,
+          "opacity": 1,
+          "clippedOut": false,
+          "collapsed": false
+        },
+        {
+          "id": "curve3",
+          "status": "ok",
+          "box": {
+            "x": 901.2,
+            "y": 533.4,
+            "w": 116,
+            "h": 11.6,
+            "right": 1017.2,
+            "bottom": 545
+          },
+          "visibleRatio": 1,
+          "opacity": 1,
+          "clippedOut": false,
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "time": 6,
+      "frame": 144,
+      "runtimeErrors": [],
+      "mediaWarnings": [],
+      "activeClips": [
+        {
+          "id": "text",
+          "status": "ok",
+          "box": {
+            "x": 930.2,
+            "y": 382.6,
+            "w": 58,
+            "h": 313.2,
+            "right": 988.2,
+            "bottom": 695.8
+          },
+          "visibleRatio": 1,
+          "opacity": 1,
+          "clippedOut": false,
+          "collapsed": false
+        }
+      ]
+    }
+  ],
+  "motionSummary": {
+    "frameCount": 2,
+    "spanSeconds": 3.0,
+    "isStaticAcrossRange": false,
+    "movingEntityCount": 4,
+    "entities": [
+      {
+        "id": "curve1",
+        "pathPx": 0,
+        "netPx": 0.0,
+        "maxStepPx": 0.0,
+        "maxSizeDeltaPx": 0.0,
+        "opacitySpan": 1.0,
+        "reversals": 0
+      },
+      {
+        "id": "curve2",
+        "pathPx": 0,
+        "netPx": 0.0,
+        "maxStepPx": 0.0,
+        "maxSizeDeltaPx": 0.0,
+        "opacitySpan": 1.0,
+        "reversals": 0
+      },
+      {
+        "id": "curve3",
+        "pathPx": 0,
+        "netPx": 0.0,
+        "maxStepPx": 0.0,
+        "maxSizeDeltaPx": 0.0,
+        "opacitySpan": 1.0,
+        "reversals": 0
+      },
+      {
+        "id": "text",
+        "pathPx": 0,
+        "netPx": 0.0,
+        "maxStepPx": 0.0,
+        "maxSizeDeltaPx": 0.0,
+        "opacitySpan": 1.0,
+        "reversals": 0
+      }
+    ],
+    "pixelDeltaMean": [
+      0.33
+    ]
+  },
+  "legibility": {
+    "referencePhoneWidth": 360,
+    "floorStageFontPx": 18.7,
+    "minStageFontPx": 37.1,
+    "minEffectiveFontPxAt360": 6.96,
+    "minShortSidePct": 3.44,
+    "belowFloorCount": 0,
+    "belowFloorTexts": [],
+    "textOverflowCount": 0,
+    "safeZoneBleedCount": 0,
+    "textOverlapPairs": []
+  },
+  "cropBox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1280.0,
+    "h": 720.0
+  },
+  "filmstripLabel": "[overview 2x1] stage at times [3, 6]"
+}

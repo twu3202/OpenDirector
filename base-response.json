@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "mode": "overview",
+  "inputHash": "6fe081d5faad36e3",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "duration": 8.0,
+  "frames": [
+    {
+      "time": 3,
+      "frame": 72,
+      "runtimeErrors": [],
+      "mediaWarnings": [],
+      "activeClips": []
+    },
+    {
+      "time": 6,
+      "frame": 144,
+      "runtimeErrors": [],
+      "mediaWarnings": [],
+      "activeClips": []
+    }
+  ],
+  "motionSummary": {
+    "frameCount": 2,
+    "spanSeconds": 3.0,
+    "isStaticAcrossRange": true,
+    "movingEntityCount": 0,
+    "entities": [],
+    "pixelDeltaMean": [
+      0.33
+    ]
+  },
+  "legibility": {
+    "referencePhoneWidth": 360,
+    "floorStageFontPx": 18.7,
+    "minStageFontPx": null,
+    "minEffectiveFontPxAt360": null,
+    "minShortSidePct": null,
+    "belowFloorCount": 0,
+    "belowFloorTexts": [],
+    "textOverflowCount": 0,
+    "safeZoneBleedCount": 0,
+    "textOverlapPairs": []
+  },
+  "cropBox": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1280.0,
+    "h": 720.0
+  },
+  "filmstripLabel": "[overview 2x1] stage at times [3, 6]"
+}
