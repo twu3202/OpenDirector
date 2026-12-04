@@ -1,0 +1,12 @@
+{
+  "status": "applied",
+  "exactReplay": true,
+  "specId": "f5650f1f-4cd5-5779-94d6-7cf73d63231f",
+  "itemId": "fa42a2e5-fe9a-5e7a-adf6-144f7ce65636",
+  "canvasItems": 1,
+  "generationSpecs": 1,
+  "jobs": 0,
+  "text": "一段旁白，两种配乐。",
+  "voice": "Vivian",
+  "submit": "opendirector --url http://127.0.0.1:62153 --session 566d39a0-5aad-4698-9823-8d9e50a047b8 --project 566d39a0-5aad-4698-9823-8d9e50a047b8 --operation-id 69b68fdf-fb66-58f6-98b7-f167a9946721 generation submit --spec-id f5650f1f-4cd5-5779-94d6-7cf73d63231f --expected-spec-revision 1 --origin-item-id fa42a2e5-fe9a-5e7a-adf6-144f7ce65636 --expected-version generation_spec:f5650f1f-4cd5-5779-94d6-7cf73d63231f:1 --expected-version canvas_item:fa42a2e5-fe9a-5e7a-adf6-144f7ce65636:1"
+}
