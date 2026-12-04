@@ -1,0 +1,36 @@
+{
+  "text": "请听这一句旁白。",
+  "records": [
+    {
+      "model": "moss-tts-1.5-flash",
+      "configId": "f6ed9d90-854f-4a32-8bdd-fe2fad11b143",
+      "voice": "voice_1.demo-name",
+      "profile": "moss-speech",
+      "itemId": "c5207232-b43b-50fd-ac73-e8effe374531",
+      "specId": "6858ea6d-d612-53a5-8590-267ab9fdef0f",
+      "exactReplay": true
+    },
+    {
+      "model": "speech-2.8-hd",
+      "configId": "4e1b0265-3152-4086-afcd-611e3c6ac640",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "profile": "minimax-speech",
+      "itemId": "3e4db73f-d430-5c7b-9fab-c5bd2dde609f",
+      "specId": "784fd49a-f5b1-592e-8267-9d9d10cd485a",
+      "exactReplay": true
+    },
+    {
+      "model": "glm-tts",
+      "configId": "d1cd308d-4e2b-4133-b750-3bf3988b3497",
+      "voice": "tongtong",
+      "profile": "zhipu-speech",
+      "itemId": "64862b92-4207-5edc-85fc-3afe3c511d7f",
+      "specId": "609763b7-971a-5c8e-a728-9edbf065d2b9",
+      "exactReplay": true
+    }
+  ],
+  "canvasItems": 3,
+  "speechSpecs": 3,
+  "jobs": 0,
+  "reloaded": true
+}
